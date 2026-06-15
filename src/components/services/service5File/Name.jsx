@@ -89,7 +89,7 @@ body::-webkit-scrollbar {
 .left h1 {
   margin-top: 50px;
   padding-top: 100px;
-  padding-left: 60px;
+  padding-left: 50px;
 
   font-size: 40px;
   font-weight: 900;

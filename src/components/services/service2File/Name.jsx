@@ -98,7 +98,7 @@ body::-webkit-scrollbar {
   text-transform: uppercase;
   line-height: 1.1;
   color: #000;
-  padding-left: 60px;
+  padding-left: 50px;
   letter-spacing: -1px;
 }
 
