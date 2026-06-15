@@ -845,17 +845,15 @@ useEffect(() => {
   min-height: 100vh;
   display: flex;
   justify-content: space-between;
-  align-items: center;
   padding: 0px 50px;
+  margin-bottom:50px;
   background: #fffffff
- 
 }
 
 /* LEFT */
 .team-left p {
   font-size: 24px;
   letter-spacing: 2px;
-   margin-top:-300px;
 }
 
 .team-left h1 {
@@ -873,8 +871,8 @@ useEffect(() => {
   font-size: 60px;
   font-weight: 400;
   line-height: 1.2;
-   margin-top:-280px;
   max-width: 600px;
+  margin-top: 20px;
 }
 
 /* FULL BLACK OVERLAY */
