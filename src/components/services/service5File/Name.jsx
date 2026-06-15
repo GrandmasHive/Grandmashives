@@ -152,7 +152,7 @@ body::-webkit-scrollbar {
 
   .left h1 {
     margin-top: 30px;
-    margin-left:5px;
+    margin-left:1px;
 
     padding: 0;
     font-size: 32px;
