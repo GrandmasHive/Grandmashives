@@ -141,6 +141,7 @@ body::-webkit-scrollbar {
   .top-section {
     flex-direction: column;
     padding-left: 10px;
+    margin-top: 0px;
   }
 
   .left,

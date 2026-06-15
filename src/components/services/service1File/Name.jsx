@@ -200,6 +200,7 @@ body::-webkit-scrollbar {
   .left,
   .right {
     width: 100%;
+    
     padding: 0;
   }
 
@@ -209,6 +210,7 @@ body::-webkit-scrollbar {
     line-height: 1.25;
     padding: 0;
     margin-left:1px;
+    margin-top:20px;
     letter-spacing: -0.5px;
   }
 
