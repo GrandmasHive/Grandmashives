@@ -24,7 +24,6 @@ function Name() {
   justify-content: center;
   overflow: visible;
   background: #e5e5e5;
-  position: relative;
   z-index: 10;
 }
 html, body {

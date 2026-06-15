@@ -29,7 +29,7 @@ export default function WorkWing() {
       <style>{`
         .podcast-soon {
           min-height: 100vh;
-          background: #000;
+          background: #000000;
           margin-top:100px;
           color: #fff;
           display: flex;

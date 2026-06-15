@@ -8,20 +8,41 @@ const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isServicesDropdownOpen, setIsServicesDropdownOpen] = useState(false);
+  const [isNavHidden, setIsNavHidden] = useState(false);
   const dropdownRef = useRef(null);
   const navbarRef = useRef(null);
   const location = useLocation();
   const navigate = useNavigate();
 
   const isServicePage = location.pathname.startsWith(ROUTES.SERVICES);
+
+  // Pages that have a hero image/video at top — navbar hides at scroll=0 on desktop
+  const isHeroTopPage =
+    location.pathname.startsWith(ROUTES.SERVICES) ||
+    location.pathname.startsWith(ROUTES.WORK) && location.pathname !== ROUTES.WORK;
+
   useEffect(() => {
+    const isDesktop = () => window.innerWidth > 1024;
+
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50);
+      const y = window.scrollY;
+      setIsScrolled(y > 50);
       setIsServicesDropdownOpen(false);
+
+      if (isHeroTopPage && isDesktop()) {
+        // Hide when within first ~60px (at the very top), show once scrolled past
+        setIsNavHidden(y < 60);
+      } else {
+        setIsNavHidden(false);
+      }
     };
+
+    // Set initial state on mount / route change
+    handleScroll();
+
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
+  }, [isHeroTopPage]);
 
   useEffect(() => {
     const handleClickOutside = (event) => {
@@ -145,8 +166,11 @@ const navHoverColor = (isScrolled || isServicePage)
         background: 'transparent',
         boxShadow: 'none',
         border: 'none',
-        transition: 'padding 0.35s cubic-bezier(0.4,0,0.2,1)',
+        transition: 'padding 0.35s cubic-bezier(0.4,0,0.2,1), opacity 0.35s ease, transform 0.35s ease',
         zIndex: 1100,
+        opacity: isNavHidden ? 0 : 1,
+        transform: isNavHidden ? 'translateY(-110%)' : 'translateY(0)',
+        pointerEvents: isNavHidden ? 'none' : 'auto',
       }}
       // mobile padding handled via CSS below
     >
@@ -180,7 +204,7 @@ const navHoverColor = (isScrolled || isServicePage)
     src={grandmahivespng}// change to your image path
     alt="Grandma's Hive"
     style={{
-      height: "80px",
+      height: "50px",
       width: "auto",
       objectFit: "contain",
     }}
@@ -621,6 +645,12 @@ const navHoverColor = (isScrolled || isServicePage)
 
         /* ── Mobile: always white navbar bar ── */
         @media (max-width: 768px) {
+          .app-navbar {
+            opacity: 1 !important;
+            transform: none !important;
+            pointer-events: auto !important;
+          }
+
           .app-navbar .navbar-inner,
           .app-navbar.scrolled .navbar-inner,
           .app-navbar:not(.scrolled) .navbar-inner {
@@ -648,9 +678,6 @@ const navHoverColor = (isScrolled || isServicePage)
 
         /* ── Mobile responsive: 768px and below ── */
         @media (max-width: 768px) {
-          .app-navbar {
-          }
-
           /* Make the SERVICES nav-item a column so submenu stacks below */
           .app-navbar .navbar-nav .nav-item.services-nav-item {
             flex-direction: column !important;
