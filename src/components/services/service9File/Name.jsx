@@ -111,7 +111,6 @@ body::-webkit-scrollbar {
           font-size: 24px;
           font-weight: 900;
           padding-left:50px;
-            margin-left: 90px;
           text-transform: uppercase;
           cursor: pointer;
         }
@@ -123,7 +122,6 @@ body::-webkit-scrollbar {
         .right {
           width: 30%;
 
-          padding-top: 150px;
           padding-left: 100px;
         }
 

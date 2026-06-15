@@ -32,7 +32,7 @@ body::-webkit-scrollbar { display: none; }
 @keyframes scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
 .top-section { display: flex; width: 100%; }
 .left { width: 65%; }
-.left h1 { font-size: 30px; font-weight: 900; text-transform: uppercase; line-height: 1.1; color: #000; padding-top: 100px; padding-left: 150px; letter-spacing: -1px; }
+.left h1 { font-size: 30px; font-weight: 900; text-transform: uppercase; line-height: 1.1; color: #000; padding-top: 100px; padding-left: 0px; letter-spacing: -1px; }
 .visit { margin-top: 40px; font-size: 24px; font-weight: 900; padding-left: 60px; text-transform: uppercase; cursor: pointer; }
 .visit:hover { text-decoration: underline; }
 .right { width: 30%; padding-top: 100px; padding-left: 100px; }

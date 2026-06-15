@@ -102,7 +102,7 @@ body::-webkit-scrollbar {
           line-height: 1.1;
           color: #000;
           padding-top: 100px;
-          padding-left:150px;
+          padding-left:60px;
           letter-spacing: -1px;
           margin-left:1px;
         }
@@ -114,7 +114,6 @@ body::-webkit-scrollbar {
           font-size: 24px;
           font-weight: 900;
           padding-left:60px;
-          margin-left: 90px;
 
 
           text-transform: uppercase;

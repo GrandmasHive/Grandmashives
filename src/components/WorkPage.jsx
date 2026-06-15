@@ -77,7 +77,8 @@ import sigAbstract from "../assets/videos/signature-abstract-loop.mp4";
           /* card positions */
           .work-item-1 {
             width: 48%;
-            margin-left: 0;
+                       margin-left: 40px;
+
             margin-top: 60px;
             margin-bottom: 0;
           }
@@ -91,7 +92,7 @@ import sigAbstract from "../assets/videos/signature-abstract-loop.mp4";
 
           .work-item-3 {
             width: 60%;
-            margin-left: 400px;
+            margin-left: 40px;
             margin-right: auto;
             margin-top: 120px;
             margin-bottom: 0;

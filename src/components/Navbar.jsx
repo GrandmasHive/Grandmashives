@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { ROUTES } from '../routes';
+import grandmahivespng from "../assets/grandmahivespng.png"
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -147,6 +148,7 @@ const navHoverColor = (isScrolled || isServicePage)
         transition: 'padding 0.35s cubic-bezier(0.4,0,0.2,1)',
         zIndex: 1100,
       }}
+      // mobile padding handled via CSS below
     >
       <div
         ref={navbarRef}
@@ -168,17 +170,21 @@ const navHoverColor = (isScrolled || isServicePage)
   className="navbar-brand text-logo-wrapper logo-hover"
   onClick={() => navigate(ROUTES.HOME)}
   style={{
-    fontFamily: '"Helvetica Neue", Helvetica, Arial, sans-serif',
-    fontWeight: 700,
-    fontSize: 'clamp(24px, 3.5vw, 34px)',
-    color: navTextColor,
-    textDecoration: 'none',
-    letterSpacing: '-1px',
-    cursor: 'pointer',
-    transition: 'color 0.35s cubic-bezier(0.4,0,0.2,1)',
+    cursor: "pointer",
+    transition: "color 0.35s cubic-bezier(0.4,0,0.2,1)",
+    display: "flex",
+    alignItems: "center",
   }}
 >
-  Grandma's Hive
+  <img
+    src={grandmahivespng}// change to your image path
+    alt="Grandma's Hive"
+    style={{
+      height: "80px",
+      width: "auto",
+      objectFit: "contain",
+    }}
+  />
 </motion.a>
 
         {/* Mobile Toggle */}
@@ -630,13 +636,21 @@ const navHoverColor = (isScrolled || isServicePage)
             color: #000000 !important;
           }
 
+          .app-navbar .navbar-brand img {
+            height: 44px !important;
+          }
+
           .app-navbar .navbar-toggler {
             background-color: #f0f0f0 !important;
+            padding: 4px 8px !important;
           }
         }
 
         /* ── Mobile responsive: 768px and below ── */
         @media (max-width: 768px) {
+          .app-navbar {
+          }
+
           /* Make the SERVICES nav-item a column so submenu stacks below */
           .app-navbar .navbar-nav .nav-item.services-nav-item {
             flex-direction: column !important;

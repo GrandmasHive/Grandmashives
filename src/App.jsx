@@ -17,6 +17,7 @@ import ServicesSection from './components/ServicesSection';
 import ClientsSection from './components/ClientsSection';
 import CanvasCursor from './components/CanvasCursor';
 import CustomCursor from './components/CustomCursor';
+import useIsDesktop from './components/useIsDesktop';
 import Footer from './components/Footer';
 
 // All other pages — lazy loaded only when visited
@@ -41,6 +42,8 @@ const WorkWing          = lazy(() => import('./components/WorkWing'));
 const WorkSwisher       = lazy(() => import('./components/WorkSwisher'));
 
 function App() {
+  const isDesktop = useIsDesktop();
+
   useEffect(() => {
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       anchor.addEventListener('click', function (e) {
@@ -57,7 +60,7 @@ function App() {
         <LegacyRedirectGuard />
         <ScrollToTop />
         <PageLoader />
-        <CustomCursor />
+        {isDesktop && <CustomCursor />}
         <div className="app">
           <Navbar />
           <Suspense fallback={null}>
@@ -71,7 +74,7 @@ function App() {
                     <ProcessSection />
                     <ServicesSection />
                     <ClientsSection />
-                    <CanvasCursor />
+                    {isDesktop && <CanvasCursor />}
                   </>
                 }
               />

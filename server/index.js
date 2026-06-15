@@ -194,27 +194,44 @@ app.post('/api/contact', contactLimiter, async (req, res) => {
     // ── Save to MongoDB ─────────────────────────────────────────────────────
     const contact = new Contact(sanitized);
     await contact.save();
+    console.log(`[contact] Saved to DB: ${sanitized.email}`);
 
-    // ── Send notification to team ───────────────────────────────────────────
-    await resend.emails.send({
-      from:    'Grandmas Hive <noreply@grandmashive.com>',
-      to:      recipients,
-      subject: `New Contact: ${sanitized.name} — ${sanitized.company}`,
-      html:    buildNotificationHtml(sanitized),
+    // ── Send notification to each admin individually ────────────────────────
+    const notifySubject = `New Contact: ${sanitized.name} — ${sanitized.company}`;
+    const notifyHtml    = buildNotificationHtml(sanitized);
+
+    const notifyResults = await Promise.allSettled(
+      recipients.map((to) =>
+        resend.emails.send({
+          from:    'Grandmas Hive <noreply@grandmashive.com>',
+          to:      [to],
+          subject: notifySubject,
+          html:    notifyHtml,
+        })
+      )
+    );
+
+    notifyResults.forEach((result, i) => {
+      if (result.status === 'fulfilled') {
+        console.log(`[contact] Notification sent to ${recipients[i]}`);
+      } else {
+        console.error(`[contact] Failed to notify ${recipients[i]}:`, result.reason);
+      }
     });
 
     // ── Send confirmation to user ───────────────────────────────────────────
-    await resend.emails.send({
+    const confirmResult = await resend.emails.send({
       from:    'Grandmas Hive <noreply@grandmashive.com>',
       to:      [sanitized.email],
       subject: 'We got your message — Grandma\'s Hive',
       html:    buildConfirmationHtml(sanitized.name),
     });
+    console.log(`[contact] Confirmation sent to ${sanitized.email}:`, confirmResult?.data?.id ?? 'ok');
 
     return res.status(201).json({ success: true, message: 'Message sent successfully.' });
 
   } catch (error) {
-    console.error('Contact form error:', error);
+    console.error('[contact] Route error:', error);
 
     if (error.message?.includes('CORS')) {
       return res.status(403).json({ error: 'Forbidden.' });

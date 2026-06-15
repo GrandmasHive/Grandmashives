@@ -97,14 +97,12 @@ body::-webkit-scrollbar {
   text-transform: uppercase;
   line-height: 1.1;
   color: #000;
-  padding-top: 150px;
   padding-left: 140px;
   letter-spacing: -1px;
 }
 
 .visit {
   margin-top: 40px;
-  margin-left: 90px;
   font-size: 24px;
   font-weight: 900;
   padding-left: 50px;
@@ -118,7 +116,6 @@ body::-webkit-scrollbar {
 
 .right {
   width: 30%;
-  padding-top: 150px;
   padding-left: 100px;
 }
 

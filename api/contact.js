@@ -168,30 +168,47 @@ export default async function handler(req, res) {
   };
 
   try {
-    // Save to MongoDB
+    // ── Save to MongoDB ────────────────────────────────────────────────────
     await connectDB();
     await Contact.create(sanitized);
+    console.log(`[contact] Saved to DB: ${sanitized.email}`);
 
-    // Send team notification
-    await resend.emails.send({
-      from:    'Grandmas Hive <noreply@grandmashive.com>',
-      to:      recipients,
-      subject: `New Contact: ${sanitized.name} — ${sanitized.company}`,
-      html:    notificationHtml(sanitized),
+    // ── Send admin notification to each recipient individually ─────────────
+    const subject = `New Contact: ${sanitized.name} — ${sanitized.company}`;
+    const html    = notificationHtml(sanitized);
+
+    const notifyResults = await Promise.allSettled(
+      recipients.map((to) =>
+        resend.emails.send({
+          from:    'Grandmas Hive <noreply@grandmashive.com>',
+          to:      [to],
+          subject,
+          html,
+        })
+      )
+    );
+
+    notifyResults.forEach((result, i) => {
+      if (result.status === 'fulfilled') {
+        console.log(`[contact] Notification sent to ${recipients[i]}`);
+      } else {
+        console.error(`[contact] Failed to notify ${recipients[i]}:`, result.reason);
+      }
     });
 
-    // Send user confirmation
-    await resend.emails.send({
+    // ── Send confirmation to the user ──────────────────────────────────────
+    const confirmResult = await resend.emails.send({
       from:    'Grandmas Hive <noreply@grandmashive.com>',
       to:      [sanitized.email],
       subject: "We got your message — Grandma's Hive",
       html:    confirmationHtml(sanitized.name),
     });
+    console.log(`[contact] Confirmation sent to ${sanitized.email}:`, confirmResult?.data?.id ?? 'ok');
 
     return res.status(201).json({ success: true, message: 'Message sent successfully.' });
 
   } catch (err) {
-    console.error('Contact handler error:', err);
+    console.error('[contact] Handler error:', err);
     return res.status(500).json({ error: 'Server error. Please try again later.' });
   }
 }
