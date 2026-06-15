@@ -685,7 +685,7 @@ useEffect(() => {
     .about-right {
       max-width: 40%;
       display: flex;
-      margin-top:280px;
+      margin-top:170px;
       margin-left:200px;
       height: 100%;
     }
@@ -1049,6 +1049,7 @@ useEffect(() => {
   .cta-section {
     margin-top: 0;
     padding: 1px 2px;
+    margin-left:15px;
   }
 
   .cta-small {
