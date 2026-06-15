@@ -80,6 +80,7 @@ body::-webkit-scrollbar {
 
 .top-section {
   display: flex;
+  margin-top:150px;
   width: 100%;
 }
 
@@ -97,7 +98,7 @@ body::-webkit-scrollbar {
   text-transform: uppercase;
   line-height: 1.1;
   color: #000;
-  padding-left: 140px;
+  padding-left: 60px;
   letter-spacing: -1px;
 }
 

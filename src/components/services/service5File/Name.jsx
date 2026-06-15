@@ -89,7 +89,7 @@ body::-webkit-scrollbar {
 .left h1 {
   margin-top: 50px;
   padding-top: 100px;
-  padding-left: 140px;
+  padding-left: 60px;
 
   font-size: 40px;
   font-weight: 900;
@@ -112,6 +112,7 @@ body::-webkit-scrollbar {
 .right {
   width: 30%;
   padding-left: 100px;
+  margin-top:150px;
 }
 
 .block {
@@ -238,7 +239,7 @@ Zone Maps & Wireframes
 Content Architecture
 User Journeys
 Product Validation</p></div>
-          <div className="block"><h3>Year</h3><p>2025</p></div>
+          <div className="block"><h3>Year</h3><p>2026</p></div>
         </div>
       </div>
     </div>

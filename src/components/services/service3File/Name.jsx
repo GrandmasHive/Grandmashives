@@ -99,7 +99,7 @@ body::-webkit-scrollbar {
           line-height: 1.1;
           color: #000;
           padding-top: 100px;
-          padding-left:140px;
+          padding-left:50px;
           letter-spacing: -1px;
           margin-top: 50px;
         }
@@ -107,7 +107,7 @@ body::-webkit-scrollbar {
         
 
         .visit {
-        
+
           margin-top: 40px;
           font-size: 24px;
           font-weight: 900;
@@ -122,6 +122,7 @@ body::-webkit-scrollbar {
 
         .right {
           width: 30%;
+          margin-top:150px;
 
           padding-left: 100px;
         }
