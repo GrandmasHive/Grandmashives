@@ -138,10 +138,7 @@ body::-webkit-scrollbar {
 /* SMALL MOBILE */
 
 @media (max-width: 900px) {
-  .top-section {
-    flex-direction: column;
-    padding: 0 15px;
-  }
+  
 
   .left,
   .right {
