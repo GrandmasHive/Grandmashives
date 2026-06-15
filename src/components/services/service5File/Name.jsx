@@ -146,13 +146,15 @@ body::-webkit-scrollbar {
   .left,
   .right {
     width: 100%;
+
     padding: 0;
   }
 
   .left h1 {
     margin-top: 30px;
-    padding: 0;
+    margin-left:5px;
 
+    padding: 0;
     font-size: 32px;
     line-height: 1.2;
   }
@@ -192,6 +194,8 @@ body::-webkit-scrollbar {
 @media (max-width: 480px) {
   .left h1 {
     font-size: 24px;
+   
+
   }
 
   .visit {
