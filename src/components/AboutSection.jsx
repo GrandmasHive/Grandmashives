@@ -237,6 +237,15 @@ useEffect(() => {
   box-sizing: border-box;
   margin-top:-150px;
 }
+  @media (max-width: 768px) {
+  #team-section,
+  #team-section * {
+    margin-top: 0;
+    padding-top: 0;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
 
 /* INNER WRAPPER */
 .cta-inner {
