@@ -16,10 +16,20 @@ const Navbar = () => {
 
   const isServicePage = location.pathname.startsWith(ROUTES.SERVICES);
 
+  // Dark-background case study pages — always show white navbar regardless of scroll
+  const isDarkCaseStudyPage =
+    location.pathname === ROUTES.WORK_WING ||
+    location.pathname === ROUTES.WORK_FANTOM ||
+    location.pathname === ROUTES.WORK_SWISHER;
+
   // Pages that have a hero image/video at top — navbar hides at scroll=0 on desktop
   const isHeroTopPage =
     location.pathname.startsWith(ROUTES.SERVICES) ||
-    location.pathname.startsWith(ROUTES.WORK) && location.pathname !== ROUTES.WORK;
+    (location.pathname.startsWith(ROUTES.WORK) &&
+      location.pathname !== ROUTES.WORK &&
+      location.pathname !== ROUTES.WORK_WING &&
+      location.pathname !== ROUTES.WORK_FANTOM &&
+      location.pathname !== ROUTES.WORK_SWISHER);
 
   useEffect(() => {
     const isDesktop = () => window.innerWidth > 1024;
@@ -138,11 +148,11 @@ const Navbar = () => {
 
   const navTabs = ['HOME', 'ABOUT', 'WORK', 'SERVICES', 'CONTACT', ];
 
- const navTextColor = (isScrolled || isServicePage)
+ const navTextColor = (isScrolled || isServicePage || isDarkCaseStudyPage)
   ? '#000000'
   : 'rgba(0, 0, 0, 0.88)';
 
-const navHoverColor = (isScrolled || isServicePage)
+const navHoverColor = (isScrolled || isServicePage || isDarkCaseStudyPage)
   ? '#111111'
   : 'rgba(0,0,0,0.9)'
 
@@ -158,7 +168,7 @@ const navHoverColor = (isScrolled || isServicePage)
 
   return (
     <nav
-      className={`navbar navbar-expand-lg fixed-top app-navbar ${(isScrolled || isServicePage) ? 'scrolled' : ''}`}
+      className={`navbar navbar-expand-lg fixed-top app-navbar ${(isScrolled || isServicePage || isDarkCaseStudyPage) ? 'scrolled' : ''}`}
       style={{
         display: 'block',
         width: '100%',

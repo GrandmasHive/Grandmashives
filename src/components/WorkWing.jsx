@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 export default function WorkWing() {
   return (
     <section className="podcast-soon">
+      
       <div className="podcast-inner">
         <motion.p className="podcast-eyebrow" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
           (GTM PUBLICATIONS)
@@ -30,7 +31,7 @@ export default function WorkWing() {
         .podcast-soon {
           min-height: 100vh;
           background: #000000;
-          margin-top:100px;
+          margin-top:70px;
           color: #fff;
           display: flex;
           flex-direction: column;

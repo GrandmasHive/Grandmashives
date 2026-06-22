@@ -267,7 +267,7 @@ body::-webkit-scrollbar {
          <div className="marquee-wrapper">
           <div className="marquee-track">
             <div className="marquee-text">
-             Gaandiva OS Gaandiva OS Gaandiva OS Gaandiva OS Gaandiva OS Gaandiva OS Gaandiva OS Gaandiva OS
+            GTM OS GTM OS GTM OS GTM OS GTM OS GTM OS GTM OS GTM OS GTM OS GTM OS GTM OS
             </div>
          
           </div>
