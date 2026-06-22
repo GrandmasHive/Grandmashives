@@ -8,7 +8,6 @@ const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isServicesDropdownOpen, setIsServicesDropdownOpen] = useState(false);
-  const [isNavHidden, setIsNavHidden] = useState(false);
   const dropdownRef = useRef(null);
   const navbarRef = useRef(null);
   const location = useLocation();
@@ -22,37 +21,18 @@ const Navbar = () => {
     location.pathname === ROUTES.WORK_FANTOM ||
     location.pathname === ROUTES.WORK_SWISHER;
 
-  // Pages that have a hero image/video at top — navbar hides at scroll=0 on desktop
-  const isHeroTopPage =
-    location.pathname.startsWith(ROUTES.SERVICES) ||
-    (location.pathname.startsWith(ROUTES.WORK) &&
-      location.pathname !== ROUTES.WORK &&
-      location.pathname !== ROUTES.WORK_WING &&
-      location.pathname !== ROUTES.WORK_FANTOM &&
-      location.pathname !== ROUTES.WORK_SWISHER);
-
   useEffect(() => {
-    const isDesktop = () => window.innerWidth > 1024;
-
     const handleScroll = () => {
       const y = window.scrollY;
       setIsScrolled(y > 50);
       setIsServicesDropdownOpen(false);
-
-      if (isHeroTopPage && isDesktop()) {
-        // Hide when within first ~60px (at the very top), show once scrolled past
-        setIsNavHidden(y < 60);
-      } else {
-        setIsNavHidden(false);
-      }
     };
 
-    // Set initial state on mount / route change
     handleScroll();
 
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
-  }, [isHeroTopPage]);
+  }, []);
 
   useEffect(() => {
     const handleClickOutside = (event) => {
@@ -176,11 +156,8 @@ const navHoverColor = (isScrolled || isServicePage || isDarkCaseStudyPage)
         background: 'transparent',
         boxShadow: 'none',
         border: 'none',
-        transition: 'padding 0.35s cubic-bezier(0.4,0,0.2,1), opacity 0.35s ease, transform 0.35s ease',
+        transition: 'padding 0.35s cubic-bezier(0.4,0,0.2,1)',
         zIndex: 1100,
-        opacity: isNavHidden ? 0 : 1,
-        transform: isNavHidden ? 'translateY(-110%)' : 'translateY(0)',
-        pointerEvents: isNavHidden ? 'none' : 'auto',
       }}
       // mobile padding handled via CSS below
     >

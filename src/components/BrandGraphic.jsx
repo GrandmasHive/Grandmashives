@@ -23,7 +23,7 @@ const S = { vectorEffect: "non-scaling-stroke" };
 
 // ---- motif renderers -------------------------------------------------------
 
-// Gaandiva OS — nodes + pipelines + data flowing into a unified record
+// GTM OS — nodes + pipelines + data flowing into a unified record
 const Nodes = () => (
   <>
     {[[60,70],[120,50],[100,120],[170,95],[150,160],[225,70],[245,140],[210,180]].map(([x,y],i)=>(

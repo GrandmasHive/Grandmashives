@@ -45,11 +45,11 @@ of the motion/graphic changes per unit.
 Each unit keeps **all of Part 1**; only its *theme, motifs, motion subject, and a
 hint of secondary hue* change.
 
-### ▸ Gaandiva OS — *CRM · workflows · data flow · intelligence · pipelines*
+### ▸ GTM OS — *CRM · workflows · data flow · intelligence · pipelines*
 1. **Themes:** unified customer data, pipelines, dashboards, intelligence.
 2. **Motion:** data points travelling along lines; scattered records *merging* into one dashboard grid; gentle node pulses.
 3. **Shapes:** connected nodes / plexus, pipeline lines, dashboard grids.
-4. **Type:** system; eyebrow `(GAANDIVA OS)`; headline states the outcome ("one source of truth").
+4. **Type:** system; eyebrow `(GTM OS)`; headline states the outcome ("one source of truth").
 5. **Whitespace:** airy; the data-motion lives in a contained card with white margins.
 6. **Contrast:** white base; a **dark data-viz card** as accent moment; lime on active nodes.
 7. **Imagery vs graphics:** graphics/data-viz first; **real product screenshots** where credible.
@@ -105,9 +105,9 @@ Verdict basis = does it obey Part 1 + its unit in Part 2?
 
 | Area | Current asset | On-system? | System rule it meets / breaks |
 |---|---|---|---|
-| **Gaandiva OS** `service1` data/network loops | `service1-tech-flow/network/data-flow/tech-motion` | ✅ on-system | Node/pipeline geometry = the unit's motif |
-| Gaandiva OS hero | ~~drone~~ → `service1-data-flow` (fixed) | ✅ | now on-theme |
-| Gaandiva OS `abstract-b` (purple particles) | | ⚠️ refine | particles aren't *data*; nudge to nodes/pipeline |
+| **GTM OS** `service1` data/network loops | `service1-tech-flow/network/data-flow/tech-motion` | ✅ on-system | Node/pipeline geometry = the unit's motif |
+| GTM OS hero | ~~drone~~ → `service1-data-flow` (fixed) | ✅ | now on-theme |
+| GTM OS `abstract-b` (purple particles) | | ⚠️ refine | particles aren't *data*; nudge to nodes/pipeline |
 | **GTM Publications** card | `signature-editorial-loop` (smoke) | ❌ off-system | smoke ≠ editorial/typographic; breaks unit theme + "graphics-with-meaning" |
 | GTM case-study page | relabeled (fixed) | ✅ copy | needs an editorial *graphic* still |
 | **Simplified Mgmt** card | `Home1.mp4` (generic clip) | ❌ off-system | no process/module motif; generic |
@@ -129,7 +129,7 @@ Verdict basis = does it obey Part 1 + its unit in Part 2?
 
 ## PART 4 — Sequence (after you approve Part 1 & 2)
 1. **Approve the system** (Parts 1–2) — this is the gate.
-2. Then prioritize replacements **by impact** (already drafted in `ASSET-REPLACEMENT-SPEC.md` / `ASSET-AUDIT.md`): Services grid → Gaandiva/GTM/Simplified cards → Service 6/2/3/5 → Hero/Banner → refinements.
+2. Then prioritize replacements **by impact** (already drafted in `ASSET-REPLACEMENT-SPEC.md` / `ASSET-AUDIT.md`): Services grid → GTM/GTM/Simplified cards → Service 6/2/3/5 → Hero/Banner → refinements.
 3. Each new asset is produced **to this system** (use the per-unit motifs + the generation prompt), then wired in 1 line each, rebuilt, and rendered for review.
 
 > Nothing gets sourced/generated until Parts 1–2 are signed off. The system is the

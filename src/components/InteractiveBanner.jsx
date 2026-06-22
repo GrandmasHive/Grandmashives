@@ -20,7 +20,7 @@ const InteractiveBanner = () => {
     {
       id: 1,
       url: cardGaandiva, // Gaandiva OS
-      title: "Gaandiva OS",
+      title: "GTM OS",
       position: "left"
     },
     {

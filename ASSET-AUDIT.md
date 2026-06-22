@@ -22,7 +22,7 @@ Legend: **R** = Replace · **K** = Keep · **K~** = Keep but refine.
 | Hero | `image1/2/3/6/8/10.png` (hover trail) + **7× Unsplash** | **R** | Random stock/lifestyle scatter; no story | Editorial brand graphics — type, grid, motion-graphic fragments of GH's work; abstract but *about the studio* |
 | Hero | `grandmahivespng.png` (logo) | **K** | Brand asset | — |
 | Hero | "MAKE LOVE" marquee (text) | **R** | Placeholder-ish copy | Brand line / positioning statement |
-| Selected Work → Gaandiva OS | `signature-abstract-loop.mp4` | **K~** | Abstract data-ish; acceptable but generic | CRM/pipeline/data-flow motion graphic |
+| Selected Work → GTM OS | `signature-abstract-loop.mp4` | **K~** | Abstract data-ish; acceptable but generic | CRM/pipeline/data-flow motion graphic |
 | Selected Work → Simplified Management | `Home1.mp4` | **R** | Generic clip, unrelated to operations | Operations/orchestration/process-systems graphic |
 | Selected Work → GTM Publications | `signature-editorial-loop.mp4` (smoke) | **R** | Smoke ≠ editorial/publishing | Editorial/publishing/media-distribution motion graphic |
 | Selected Work → Podcast Studio | `podcast.mp4` | **K~** | If real studio footage, keep; confirm | Audio/recording/production motif if not real |
@@ -41,7 +41,7 @@ Legend: **R** = Replace · **K** = Keep · **K~** = Keep but refine.
 
 | Section | Current asset | K/R | Reason | Replacement direction |
 |---|---|---|---|---|
-| Gaandiva OS card | `signature-abstract-loop.mp4` | **K~** | As above | CRM/data motif |
+| GTM OS card | `signature-abstract-loop.mp4` | **K~** | As above | CRM/data motif |
 | Simplified Management card | `Home1.mp4` | **R** | Off-topic generic | Operations/process motif |
 | GTM Publications card | `signature-editorial-loop.mp4` | **R** | Not editorial | Publishing/media motif |
 | Podcast Studio card | `podcast.mp4` | **K~** | Confirm real | Audio/studio motif |
@@ -50,7 +50,7 @@ Legend: **R** = Replace · **K** = Keep · **K~** = Keep but refine.
 
 | Page | Current state | K/R | Reason | Replacement direction |
 |---|---|---|---|---|
-| WorkFantom / WorkWing / WorkSwisher | **All identical "(THE PODCAST) — studio is warming up — COMING SOON"** placeholder (dark, text-only) | **R** | 3 different cards all land on the same empty page; no real case study | Build a real case study per project (Gaandiva OS, GTM Publications, Podcast Studio) **or** distinct, correctly-labelled "coming soon" per project |
+| WorkFantom / WorkWing / WorkSwisher | **All identical "(THE PODCAST) — studio is warming up — COMING SOON"** placeholder (dark, text-only) | **R** | 3 different cards all land on the same empty page; no real case study | Build a real case study per project (GTM OS, GTM Publications, Podcast Studio) **or** distinct, correctly-labelled "coming soon" per project |
 
 ## INSIGHTS  `/i3f7j4r`
 
@@ -71,7 +71,7 @@ Legend: **R** = Replace · **K** = Keep · **K~** = Keep but refine.
 
 | Service (theme) | Current assets | K/R | Reason | Replacement direction |
 |---|---|---|---|---|
-| **Service 1 — Gaandiva OS** (CRM/data/pipelines) | `planevideo.mp4` **(drone)** | **R** | Off-topic aerial footage on flagship product page | CRM/workflow/pipeline/data-flow graphic |
+| **Service 1 — GTM OS** (CRM/data/pipelines) | `planevideo.mp4` **(drone)** | **R** | Off-topic aerial footage on flagship product page | CRM/workflow/pipeline/data-flow graphic |
 | | `service1-tech-flow / network / tech-motion / data-flow / abstract-a / abstract-b.mp4` | **K~** | Network/data motifs are on-topic; `abstract-b` (purple particles) weakest | Keep the data/network ones; align `abstract-b` to pipelines |
 | | `serveice1div.png`, Name: `ThreeDM.mp4`, `service3.png` | **R** | Generic/cross-used stock | Product/data graphics |
 | **Service 2 — Design/Tech** | **8× Framer** videos + `service2.mp4` | **R** | Raw external stock | Design-system/craft motion graphics |
@@ -98,7 +98,7 @@ Legend: **R** = Replace · **K** = Keep · **K~** = Keep but refine.
 
 **Tier 1 — do first (most visible / most off-brand):**
 1. **Services index — 10 stock card images** (the whole grid; highest-traffic, all generic stock).
-2. **Gaandiva OS `planevideo.mp4` (drone)** — off-topic on the flagship product page.
+2. **GTM OS `planevideo.mp4` (drone)** — off-topic on the flagship product page.
 3. **Homepage/Work cards** — Simplified Management (`Home1`) + GTM Publications (smoke) → on-topic graphics.
 4. **Work case-study pages** — 3 cards → 1 identical "coming soon"; build real (or distinct) content.
 5. **Homepage Hero + Interactive Banner stock** (Unsplash trail + Framer "Team image") — first impression.

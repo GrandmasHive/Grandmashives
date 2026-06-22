@@ -16,7 +16,7 @@ import sigAbstract from "../assets/videos/signature-abstract-loop.mp4";
   const workItems = [
     {
   id: 1,
-  title: 'Gaandiva OS',
+  title: 'GTM OS',
   description: 'A powerful CRM platform that helps businesses manage customer relationships, streamline sales pipelines, automate workflows, and drive growth through actionable insights.',
   category: 'CRM Platform',
   video: cardGaandiva,

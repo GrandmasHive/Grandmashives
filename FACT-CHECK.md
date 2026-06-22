@@ -2,7 +2,7 @@
 
 > Scope: catalogs every **factual** value on the site that needs human confirmation
 > before public launch. **No values here have been changed, guessed, or invented.**
-> The two *confirmed* changes (service1 "GTM OS"→"Gaandiva OS"; homepage portfolio
+> The two *confirmed* changes (service1 "GTM OS"→"GTM OS"; homepage portfolio
 > cards → the 4 real projects) were implemented separately — see the commit.
 > Items below remain **unchanged**, pending your confirmation.
 
@@ -87,7 +87,7 @@
 
 | Card | Interim link used (existing route) | File : line | Recommended action | Blocks? |
 |---|---|---|---|---|
-| Gaandiva OS | `ROUTES.SERVICE_1` (the existing Gaandiva page) | `src/components/WorkSection.jsx` | Confirm final destination. | P1 |
+| GTM OS | `ROUTES.SERVICE_1` (the existing Gaandiva page) | `src/components/WorkSection.jsx` | Confirm final destination. | P1 |
 | Simplified Management | `ROUTES.WORK` (interim) | `WorkSection.jsx` | Needs real destination. | P1 |
 | GTM Publications | `ROUTES.WORK_WING` (mirrors `/work` mapping) | `WorkSection.jsx` | Confirm. | P1 |
 | Podcast Studio | `ROUTES.WORK_SWISHER` (mirrors `/work` mapping) | `WorkSection.jsx` | Confirm. | P1 |

@@ -29,7 +29,7 @@ H.264 `.mp4` (motion) / `.webp`/`.png` (still), seamless loop, muted, `≤4 MB`.
 | 1 | `ServicesPage.jsx` (`/s4t8v1z`) services array, `image:` ×10 | "What We Do" cards | 10× Unsplash photos | `svc-3dmotion.webp`, `svc-strategy.webp`, `svc-uiux.webp`, `svc-webgl.webp`, `svc-interactive.webp`, `svc-brand.webp`, `svc-mobile.webp`, `svc-ecommerce.webp`, `svc-aiml.webp`, `svc-cloud.webp` | One editorial graphic per service, each abstractly illustrating that discipline (e.g. UI/UX → wireframe/grid; WebGL → 3D mesh; Cloud → node/infra) |
 | 2 | `WorkSection.jsx` + `WorkPage.jsx` | Simplified Management card | `Home1.mp4` | `work-simplified.mp4` | Operations / orchestration / process-systems motion |
 | 3 | `WorkSection.jsx` + `WorkPage.jsx` | GTM Publications card | `signature-editorial-loop.mp4` | `work-gtm-publications.mp4` | Editorial / publishing / media-distribution / audiences motion |
-| 4 | `WorkSection.jsx` + `WorkPage.jsx` | Gaandiva OS card | `signature-abstract-loop.mp4` (K~) | `work-gaandiva.mp4` (optional upgrade) | CRM / pipeline / data-flow motion |
+| 4 | `WorkSection.jsx` + `WorkPage.jsx` | GTM OS card | `signature-abstract-loop.mp4` (K~) | `work-gaandiva.mp4` (optional upgrade) | CRM / pipeline / data-flow motion |
 | 5 | `Hero.jsx` | Homepage hero trail | `image1/2/3/6/8/10.png` + 7× Unsplash | `hero-1.webp` … | Editorial brand fragments (type, grid, work crops) — about the studio, not lifestyle |
 | 6 | `InteractiveBanner.jsx` | banner "Team image" | 1× Framer image | `banner-still.webp` | On-brand still matching that banner slot's label |
 
@@ -77,7 +77,7 @@ H.264 `.mp4` (motion) / `.webp`/`.png` (still), seamless loop, muted, `≤4 MB`.
 > set. Style ref: Strange Pixels — confident, minimal, premium."
 >
 > **Per-asset fills:**
-> - **Gaandiva OS** → THEME: CRM systems & data pipelines · MOTIFS: flowing nodes, records merging into a unified dashboard grid, pipeline lines.
+> - **GTM OS** → THEME: CRM systems & data pipelines · MOTIFS: flowing nodes, records merging into a unified dashboard grid, pipeline lines.
 > - **GTM Publications** → THEME: editorial publishing & distribution · MOTIFS: column grids, headlines/type setting, signals fanning out to audiences across verticals.
 > - **Simplified Management** → THEME: operations & orchestration · MOTIFS: interlocking modules, process flows, tasks routing through a clean system.
 > - **Podcast Studio** → THEME: audio production · MOTIFS: waveform, mixing levels, recording-session geometry.
