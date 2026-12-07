@@ -1,7 +1,171 @@
 {
+  "redirects": [
+    {
+      "source": "/about",
+      "destination": "/a7x9k2m",
+      "permanent": true
+    },
+    {
+      "source": "/work",
+      "destination": "/w8p3n6q",
+      "permanent": true
+    },
+    {
+      "source": "/insights",
+      "destination": "/i3f7j4r",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/c9r2y5k",
+      "permanent": true
+    },
+    {
+      "source": "/services",
+      "destination": "/s4t8v1z",
+      "permanent": true
+    },
+    {
+      "source": "/services/1",
+      "destination": "/s4t8v1z/m2k9p7r",
+      "permanent": true
+    },
+    {
+      "source": "/services/2",
+      "destination": "/s4t8v1z/b6n3x8w",
+      "permanent": true
+    },
+    {
+      "source": "/services/3",
+      "destination": "/s4t8v1z/p5q1h4d",
+      "permanent": true
+    },
+    {
+      "source": "/services/4",
+      "destination": "/s4t8v1z/r7v2j9f",
+      "permanent": true
+    },
+    {
+      "source": "/services/5",
+      "destination": "/s4t8v1z/t3z6c8n",
+      "permanent": true
+    },
+    {
+      "source": "/services/6",
+      "destination": "/s4t8v1z/k4y7m2x",
+      "permanent": true
+    },
+    {
+      "source": "/services/7",
+      "destination": "/s4t8v1z/d9w5b1q",
+      "permanent": true
+    },
+    {
+      "source": "/services/8",
+      "destination": "/s4t8v1z/f8r3n6k",
+      "permanent": true
+    },
+    {
+      "source": "/services/9",
+      "destination": "/s4t8v1z/h2v9t4z",
+      "permanent": true
+    },
+    {
+      "source": "/services/10",
+      "destination": "/s4t8v1z/j6p1w7c",
+      "permanent": true
+    },
+    {
+      "source": "/work/fantom",
+      "destination": "/w8p3n6q/x5k2m9r",
+      "permanent": true
+    },
+    {
+      "source": "/work/wing",
+      "destination": "/w8p3n6q/q7j4v1n",
+      "permanent": true
+    },
+    {
+      "source": "/work/swisher",
+      "destination": "/w8p3n6q/y3b8f6p",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
-      "source": "/((?!api/).*)",
+      "source": "/a7x9k2m",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/w8p3n6q",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/i3f7j4r",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/c9r2y5k",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/s4t8v1z",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/s4t8v1z/m2k9p7r",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/s4t8v1z/b6n3x8w",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/s4t8v1z/p5q1h4d",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/s4t8v1z/r7v2j9f",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/s4t8v1z/t3z6c8n",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/s4t8v1z/k4y7m2x",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/s4t8v1z/d9w5b1q",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/s4t8v1z/f8r3n6k",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/s4t8v1z/h2v9t4z",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/s4t8v1z/j6p1w7c",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/w8p3n6q/x5k2m9r",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/w8p3n6q/q7j4v1n",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/w8p3n6q/y3b8f6p",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/s4t8v1z/:id",
       "destination": "/index.html"
     }
   ]
