@@ -28,6 +28,12 @@ export const ROUTES = {
   WORK_FANTOM:   '/w8p3n6q/x5k2m9r',
   WORK_WING:     '/w8p3n6q/q7j4v1n',
   WORK_SWISHER:  '/w8p3n6q/y3b8f6p',
+
+  // Policy pages. Readable paths on purpose: payment providers and
+  // customers look for them by these names.
+  PRIVACY:  '/privacy-policy',
+  TERMS:    '/terms-and-conditions',
+  REFUNDS:  '/refund-and-cancellation-policy',
 };
 
 // Maps old readable paths → new obfuscated paths (used for redirect guards)

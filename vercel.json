@@ -89,6 +89,26 @@
       "source": "/work/swisher",
       "destination": "/w8p3n6q/y3b8f6p",
       "permanent": true
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/terms",
+      "destination": "/terms-and-conditions",
+      "permanent": true
+    },
+    {
+      "source": "/refund-policy",
+      "destination": "/refund-and-cancellation-policy",
+      "permanent": true
+    },
+    {
+      "source": "/refunds",
+      "destination": "/refund-and-cancellation-policy",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -162,6 +182,18 @@
     },
     {
       "source": "/w8p3n6q/y3b8f6p",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/terms-and-conditions",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/refund-and-cancellation-policy",
       "destination": "/index.html"
     },
     {
