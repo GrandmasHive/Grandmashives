@@ -30,7 +30,7 @@ export default function LegalPage({ title, children }) {
 export function ContactBlock() {
   return (
     <address className="legal-contact">
-      <strong>{COMPANY.legalName}</strong>
+      <strong>{COMPANY.legalName}</strong> (LLPIN {COMPANY.llpin})
       <br />
       Registered office: {COMPANY.registeredOffice}
       <br />

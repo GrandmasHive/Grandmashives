@@ -4,7 +4,8 @@
 export const COMPANY = {
   legalName: "Grandma's Hive LLP",
   brandName: "Grandma's Hive",
-  registeredOffice: 'B-506, Atma House, Ashram Road, Ahmedabad, Gujarat 380009, India',
+  llpin: 'ACG-4754',
+  registeredOffice: 'B-506, Atma House, Nr Paradise Hotel, Opp. Old Reserve Bank, Ahmedabad, Gujarat 380009, India',
   email: 'hello@grandmashive.com',
   website: 'www.grandmashive.com',
   lastUpdated: '17 December 2026',

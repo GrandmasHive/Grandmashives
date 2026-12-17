@@ -302,7 +302,7 @@ export default function Footer() {
                 AMD — {amdTime} 
               </h2>
               <div className="office-info">
-               B-506 Atma House, Ashram Road
+               B-506 Atma House
                </div>
 
               <div className="office-info">
