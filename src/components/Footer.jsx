@@ -1,4 +1,7 @@
 import React, { useState, useEffect } from "react";
+import { Link } from "react-router-dom";
+import { ROUTES } from "../routes";
+import { COMPANY } from "./legal/company";
 
 function useLocalTime(timezone) {
   const fmt = new Intl.DateTimeFormat('en-US', {
@@ -43,6 +46,19 @@ export default function Footer() {
           padding:28px 18px 12px 18px;
           position:relative;
           overflow:hidden;
+        }
+
+        .footer-legal-links{
+          display:flex;
+          flex-wrap:wrap;
+          gap:6px 16px;
+          margin-top:6px;
+        }
+
+        .footer-legal-links a{
+          color:inherit;
+          text-decoration:underline;
+          text-underline-offset:3px;
         }
 
         .footer-top{
@@ -286,7 +302,7 @@ export default function Footer() {
                 AMD — {amdTime} 
               </h2>
               <div className="office-info">
-               508 Atma House
+               B-506 Atma House, Ashram Road
                </div>
 
               <div className="office-info">
@@ -386,7 +402,13 @@ export default function Footer() {
 
         <div className="footer-bottom">
           <div className="copyright">
-            All rights reserved ©2026
+            ©2026 {COMPANY.legalName}. All rights reserved.
+            <div className="footer-legal-links">
+              <Link to={ROUTES.PRIVACY}>Privacy Policy</Link>
+              <Link to={ROUTES.TERMS}>Terms</Link>
+              <Link to={ROUTES.REFUNDS}>Refunds and Cancellations</Link>
+              <Link to={ROUTES.CONTACT}>Contact</Link>
+            </div>
           </div>
 
           <div className="family-text">
