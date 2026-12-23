@@ -1,0 +1,83 @@
+.legal-page {
+  background: #ffffff;
+  color: #111111;
+  padding: 160px 24px 96px;
+}
+
+.legal-inner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.legal-kicker {
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #555555;
+  margin: 0 0 12px;
+}
+
+.legal-title {
+  font-size: clamp(32px, 6vw, 56px);
+  font-weight: 700;
+  line-height: 1.05;
+  margin: 0 0 12px;
+}
+
+.legal-updated {
+  font-size: 14px;
+  color: #555555;
+  margin: 0 0 48px;
+}
+
+.legal-body h2 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 40px 0 12px;
+}
+
+.legal-body p,
+.legal-body li {
+  font-size: 16px;
+  line-height: 1.65;
+  margin: 0 0 12px;
+}
+
+.legal-body ul {
+  padding-left: 20px;
+  margin: 0 0 12px;
+}
+
+.legal-body a,
+.legal-nav a,
+.legal-contact a {
+  color: #111111;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.legal-contact {
+  font-style: normal;
+  font-size: 16px;
+  line-height: 1.65;
+  background: #f4f4f4;
+  border-left: 4px solid #dfff00;
+  padding: 16px 20px;
+  margin: 12px 0;
+}
+
+.legal-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-top: 64px;
+  padding-top: 24px;
+  border-top: 1px solid #dddddd;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .legal-page {
+    padding: 120px 20px 72px;
+  }
+}

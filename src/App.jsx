@@ -40,6 +40,9 @@ const Service10         = lazy(() => import('./components/services/Service10'));
 const WorkFantom        = lazy(() => import('./components/WorkFantom'));
 const WorkWing          = lazy(() => import('./components/WorkWing'));
 const WorkSwisher       = lazy(() => import('./components/WorkSwisher'));
+const PrivacyPolicy     = lazy(() => import('./components/legal/PrivacyPolicy'));
+const TermsAndConditions = lazy(() => import('./components/legal/TermsAndConditions'));
+const RefundPolicy      = lazy(() => import('./components/legal/RefundPolicy'));
 
 function App() {
   const isDesktop = useIsDesktop();
@@ -97,6 +100,9 @@ function App() {
               <Route path={ROUTES.WORK_FANTOM}    element={<WorkFantom />} />
               <Route path={ROUTES.WORK_WING}      element={<WorkWing />} />
               <Route path={ROUTES.WORK_SWISHER}   element={<WorkSwisher />} />
+              <Route path={ROUTES.PRIVACY}        element={<PrivacyPolicy />} />
+              <Route path={ROUTES.TERMS}          element={<TermsAndConditions />} />
+              <Route path={ROUTES.REFUNDS}        element={<RefundPolicy />} />
             </Routes>
           </Suspense>
           <Footer />
