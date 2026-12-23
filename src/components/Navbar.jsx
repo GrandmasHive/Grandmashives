@@ -13,7 +13,7 @@ const Navbar = () => {
   const location = useLocation();
   const navigate = useNavigate();
 
-  const isServicePage = location.pathname.startsWith(ROUTES.SERVICES);
+  const isServicePage = location.pathname.startsWith(ROUTES.SERVICES) || location.pathname === ROUTES.SERVICE_1;
 
   // Dark-background case study pages — always show white navbar regardless of scroll
   const isDarkCaseStudyPage =

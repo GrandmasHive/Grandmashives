@@ -210,7 +210,7 @@ useEffect(() => {
       Are you ready <br /> to take action?
     </h2>
        
-    <a href="/c9r2y5k" style={{ textDecoration: "none" }}>
+    <a href={ROUTES.CONTACT} style={{ textDecoration: "none" }}>
   <h1 className="cta-big">
     LET’S CHAT.
   </h1>
