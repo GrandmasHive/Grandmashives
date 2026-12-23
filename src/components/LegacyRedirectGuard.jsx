@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { LEGACY_REDIRECTS } from '../routes';
 
-// Intercepts any old readable URL and permanently redirects to the obfuscated path.
+// Sends any old address to its current page (in-app links; vercel.json covers direct visits).
 const LegacyRedirectGuard = () => {
   const location = useLocation();
   const navigate = useNavigate();
